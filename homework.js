@@ -12,4 +12,4 @@ function nine(a) {return a?a(9):9}
 function plus(y) {return function(x){return x+y}}
 function minus(y) {return function(x){return x-y}}
 function times(y) {return function(x){return x*y}}
-function dividedBy(y) {return function(x){return Math.floor(x/y)}}
+function dividedBy_change(y) {return function(x){return Math.floor(x/y)}}
